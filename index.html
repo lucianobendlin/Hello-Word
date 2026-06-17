@@ -3,28 +3,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello Word</title>
+    <title>Hello World</title> 
+    
+    <style>
+        /* Reset básico e fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            align-items: center;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            color: white;
+            width: 100%;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Seção Principal */
+        section {
+            max-width: 800px;
+            width: 90%;
+            margin: 40px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            flex: 1;
+        }
+
+        /* Transformando as informações de HTML e CSS em "cards" visuais */
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 5px solid #4f46e5;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+        }
+
+        .card h2 {
+            color: #4f46e5;
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        /* Estilização da Imagem */
+        .img-container {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1e293b;
+            color: #94a3b8;
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+
+        footer p {
+            font-weight: 500;
+        }
+    </style>
 </head>
 <body>
- <header>
-    <h1>Hello World</h1>
-    <p>Que bom te ver aqui, Fulano</p>
 
- </header> 
+    <header>
+        <h1>Hello World</h1>
+        <p>Que bom te ver aqui, Fulano!</p>
+    </header> 
  
-<section>
-    <h2>HTML</h2>
-    <P>Hypertext Markup Language (em português, Linguagem de Marcação de Hipertexto) estrutura a sua página web</P>
+    <section>
+        <div class="card">
+            <h2>HTML</h2>
+            <p><strong>Hypertext Markup Language</strong> (em português, Linguagem de Marcação de Hipertexto) estrutura a sua página web.</p>
+        </div>
 
-<h2>CSS</h2>    
-<P>Cascading Style Sheets (em português, Folha de Estilo em Cascata) estiliza a sua página web </P>
-<img src = "Imagem/Olá Mundo.png" alt = "Imagem com figuras geométricas ao fundo e uma figura do planeta Terra a frente, com a inscrição Olá Mundo em letras coloridas">
+        <div class="card">
+            <h2>CSS</h2> 
+            <p><strong>Cascading Style Sheets</strong> (em português, Folha de Estilo em Cascata) estiliza e dá vida à sua página web.</p>
+        </div>
 
-</section>
+        <div class="img-container">
+            <img src="Imagem/Olá Mundo.png" alt="Imagem com figuras geométricas ao fundo e uma figura do planeta Terra à frente, com a inscrição Olá Mundo em letras coloridas">
+        </div>
+    </section>
 
-<footer>
-    <p>Uma página desenvolvida por Alura Start</p>
+    <footer>
+        <p>Uma página desenvolvida por Alura Start</p>
+    </footer>
 
-</footer>
 </body>
 </html>
